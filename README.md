@@ -15,7 +15,7 @@ Targeting Summer 2027 SDE / Backend / software engineering internships.
 | **[enterprise-risk-banking-engine](https://github.com/kumar-pavan-kb/enterprise-risk-banking-engine)** | Python (`Decimal` fixed-precision), NumPy/SciPy, Ruff, Mypy `--strict`, Pytest | Basel III/IV credit risk stress-testing engine with vectorized Monte Carlo simulations and strict CI/CD checks. |
 | **[legal-dms](https://github.com/kumar-pavan-kb/legal-dms)** | FastAPI, PostgreSQL, SeaweedFS/MinIO, Redis, PySide6, Docker | Standalone on-premise client-server document management system built for zero-cloud local deployment. |
 | **[aegis-grid](https://github.com/kumar-pavan-kb/aegis-grid)** *(Building now)* | Atlassian Forge | Banking compliance and blast-radius tracking app built for Atlassian Codegeist 2026. |
-| **StockSentry AI** | Python, Scikit-Learn, IBM LinuxONE | **2nd Runner-up** at Shooting Stars IBM Z Datathon 2026; awarded a 6-month IBM LinuxONE server extension and IBM Z Day showcase invite. |
+| **[StockSentry AI](https://github.com/kumar-pavan-kb/StockSentryAI)** | Python, Scikit-Learn, IBM LinuxONE | **2nd Runner-up** at Shooting Stars IBM Z Datathon 2026; awarded a 6-month IBM LinuxONE server extension and IBM Z Day showcase invite. |
 | **[cloud-run-fastapi](https://github.com/kumar-pavan-kb/cloud-run-fastapi)** | Python, FastAPI, Google Cloud Run, Functions Framework | Serverless scale-to-zero API gateway; completed with a **100/100** deployment score on Google Cloud Skills Boost. |
 
 ---
