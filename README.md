@@ -2,7 +2,7 @@
 ### Hi, I'm Pavan Kumar K B
 
 2nd-year B.E. CSE undergraduate in Bengaluru focused on **backend systems, financial risk engineering, and on-premise software architecture**. 
-Targeting **Summer 2027 SDE / Backend / software engineering internships **.
+Targeting Summer 2027 SDE / Backend / software engineering internships.
 
 [LinkedIn](https://www.linkedin.com/in/pavan-kumar-kb) · [Email](mailto:pavanku07mar@gmail.com) · [LeetCode / Codeforces](#)
 
@@ -28,7 +28,7 @@ Targeting **Summer 2027 SDE / Backend / software engineering internships **.
 ---
 
 ### Real Activity & Benchmarks
-* **Competitive Programming:** Active on LeetCode & Codeforces *(add your solved count / rating here once updated)*
+* **Competitive Programming:** Active on LeetCode & Codeforces 
 * **Academics:** 9.1 CGPA — B.E. Computer Science & Engineering (Class of 2029)
 
 <!-- Optional: Keep only ONE minimal stat card, or delete these two lines to let GitHub's native contribution graph speak for itself 
