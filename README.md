@@ -4,12 +4,6 @@
 
 [LinkedIn](https://www.linkedin.com/in/pavan-kumar-kb) · [Email](mailto:pavanku07mar@gmail.com) · [LeetCode](https://leetcode.com/u/ypdH0yhmQz/) · [Codeforces](https://codeforces.com/profile/pk_kb)
 
-## Pavan Kumar K B
-
-2nd-year B.E. CSE undergraduate at Rajarajeswari College of Engineering, Bengaluru, focused on backend systems and on-premise software architecture. Targeting **Summer 2027 Backend / Software Engineering internships**.
-
-LinkedIn · [Email](mailto:pavanku07mar@gmail.com) · LeetCode · Codeforces
-
 ### Projects
 
 | Project | Stack & Architecture | Outcome / Status |
